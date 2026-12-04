@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Noura, bijoux sur mesure à Lomé. Bijoux permanents, gravure, Charm Bar et Ear Styling.">
+<meta name="theme-color" content="#321616">
+<title>NOURA — Bijoux sur mesure à Lomé</title>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<div class="announcement">Bijoux sur mesure · Lomé, Togo</div>
+<header class="header">
+  <a class="logo" href="#" aria-label="Noura, accueil">NOURA<span>BIJOUX CRÉATEUR</span></a>
+  <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Navigation principale"><a href="#creation">Les créations</a><a href="#infinity">Infinity</a><a href="#boutique">La boutique</a></nav>
+  <a class="nav-action" href="https://wa.me/22899220089" target="_blank" rel="noopener">WhatsApp</a>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">COLLECTION 2026</p>
+    <h1>The link<br><em>to you.</em></h1>
+    <p class="intro">L’art du bijou sur mesure.</p>
+    <p class="hero-note">Une chaîne, une initiale, un souvenir.<br>Imaginez le bijou qui raconte le vôtre.</p>
+    <div class="hero-actions">
+      <a class="button" href="#creation">Explorer les créations</a>
+      <a class="textlink" href="https://maps.app.goo.gl/e4i7SkWoWKt3Defr5?g_st=ic" target="_blank" rel="noopener">Trouver la boutique</a>
+    </div>
+  </div>
+  <figure class="campaign">
+    <img src="assets/campaign.webp" width="329" height="360" fetchpriority="high" alt="Une femme en tailleur noir présente un sac Noura sur le fond rouge de la campagne 2026">
+  </figure>
+</section>
+<section class="films wrap" aria-labelledby="films-title">
+  <div class="section-heading"><p class="eyebrow">NOURA EN VIDÉO</p><h2 id="films-title">Les bijoux <em>en mouvement.</em></h2></div>
+  <div class="film-grid">
+    <button type="button" data-film="bracelets" data-title="Bracelets permanents"><img src="assets/bracelets-poster.webp" alt="" loading="lazy"><span><b aria-hidden="true">▶</b> Bracelets permanents</span></button>
+    <button type="button" data-film="mailles" data-title="Or ou argent"><img src="assets/mailles-poster.webp" alt="" loading="lazy"><span><b aria-hidden="true">▶</b> Or ou argent</span></button>
+  </div>
+  <p class="film-source"><a class="textlink" href="https://www.tiktok.com/@nourajewelery" target="_blank" rel="noopener">Voir Noura sur TikTok</a></p>
+  <dialog id="film-dialog" aria-labelledby="film-title">
+    <div class="dialog-heading"><h3 id="film-title"></h3><form method="dialog"><button type="submit" aria-label="Fermer la vidéo">×</button></form></div>
+    <video controls playsinline></video>
+  </dialog>
+</section>
+<section class="collection wrap" id="creation">
+  <div class="section-heading"><p class="eyebrow">LES CRÉATIONS</p><h2>Un bijou qui vous <em>ressemble.</em></h2></div>
+  <div class="filters" role="group" aria-label="Filtrer les créations">
+    <button type="button" data-filter="all" aria-pressed="true">Tout voir</button>
+    <button type="button" data-filter="infinity" aria-pressed="false">Bijou permanent</button>
+    <button type="button" data-filter="personal" aria-pressed="false">Personnalisation</button>
+    <button type="button" data-filter="ear" aria-pressed="false">Ear Styling</button>
+  </div>
+  <div class="cards" id="cards">
+    <article data-category="infinity"><img src="assets/infinity.webp" alt="Trois poignets réunis, chacun portant une chaîne fine" loading="lazy"><h3>Infinity</h3><p>Une chaîne fine, ajustée et soudée sur mesure.</p><a class="textlink" href="#infinity">Découvrir Infinity</a></article>
+    <article data-category="personal"><img src="assets/engraving.webp" alt="Collier fin avec breloque de couleur et pendentif à initiale" loading="lazy"><h3>Gravure &amp; stamping</h3><p>Une initiale ou un souvenir à porter au quotidien.</p><a class="textlink" href="https://wa.me/22899220089?text=Bonjour%20Noura%20%21%20Je%20souhaite%20cr%C3%A9er%20un%20bijou%20personnalis%C3%A9." target="_blank" rel="noopener">Parler de ma gravure</a></article>
+    <article data-category="personal"><img src="assets/charms.webp" alt="Chaînes fines avec médaillons personnalisés" loading="lazy"><h3>Charm Bar</h3><p>Composez votre bijou avec les breloques qui vous parlent.</p><a class="textlink" href="https://wa.me/22899220089?text=Bonjour%20Noura%20%21%20Je%20souhaite%20d%C3%A9couvrir%20le%20Charm%20Bar." target="_blank" rel="noopener">Composer mon bijou</a></article>
+    <article data-category="ear"><img src="assets/muse.webp" alt="Portrait de la collection Noura" loading="lazy"><h3>Ear Styling</h3><p>Imaginez une composition de bijoux d’oreille à votre goût.</p><a class="textlink" href="https://wa.me/22899220089?text=Bonjour%20Noura%20%21%20Je%20souhaite%20en%20savoir%20plus%20sur%20le%20Ear%20Styling." target="_blank" rel="noopener">Découvrir le Ear Styling</a></article>
+  </div>
+</section>
+<section class="infinity" id="infinity">
+  <img class="infinity-photo" src="assets/atelier.webp" width="388" height="531" alt="À l’atelier Noura, une créatrice soude une chaîne au poignet d’une cliente" loading="lazy">
+  <div class="infinity-copy">
+    <p class="eyebrow">LE BIJOU PERMANENT</p><h2>Infinity</h2>
+    <p>Un lien à porter au poignet, au cou ou à la cheville. Choisissez une maille, puis la chaîne est ajustée à votre taille et soudée directement sur vous.</p>
+    <p class="materials">25 mailles · Or 14 carats · Argent 925 · Gold filled</p>
+    <a class="button light" href="https://wa.me/22899220089?text=Bonjour%20Noura%20%21%20Je%20souhaite%20un%20bijou%20permanent%20Infinity.%20Pouvez-vous%20me%20renseigner%20sur%20les%20mailles%20et%20les%20tarifs%20%3F" target="_blank" rel="noopener">Choisir mon bijou permanent</a>
+  </div>
+</section>
+<section class="visit" id="boutique">
+  <div class="visit-copy">
+    <p class="eyebrow">LA BOUTIQUE</p><h2>Retrouvons-nous<br><em>à Lomé.</em></h2>
+    <address>Avenue Pya, près de la station Total Djidjolé<br>Lomé, Togo</address>
+    <p>De 9 h à 19 h. Bijou permanent et stamping accessibles sans rendez-vous.</p>
+    <div class="visit-actions">
+      <a class="button" href="https://maps.app.goo.gl/e4i7SkWoWKt3Defr5?g_st=ic" target="_blank" rel="noopener">Ouvrir Google Maps</a>
+      <a class="textlink" href="https://wa.me/22899220089" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+    </div>
+  </div>
+  <img src="assets/gift.webp" width="310" height="158" alt="Deux mains échangent un écrin Noura" loading="lazy">
+</section>
+</main>
+<footer><a class="logo" href="#" aria-label="Noura, retour en haut">NOURA<span>BIJOUX CRÉATEUR</span></a><div><a href="https://www.instagram.com/_nourastore/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@nourajewelery" target="_blank" rel="noopener">TikTok</a><a href="mailto:anoura.akaya@gmail.com">Email</a></div><small>© 2026 Noura</small></footer>
+</body>
+</html>
